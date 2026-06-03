@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vercel
+daily_run.log
+daily_run.out
+daily_run.err
+.DS_Store

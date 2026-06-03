@@ -1,0 +1,196 @@
+{
+  "_comment": "NVIDIA 投资的美股上市公司. 持仓类型: equity_13f (法定 13F 披露), strategic_announced (公开宣布的直接投资), exited (已减仓/清仓), strategic_partner (战略伙伴, 不确定持股)",
+  "_last_refreshed": null,
+  "_source": "Manually curated 2026-06, will be auto-extended by 13F refresher",
+  "companies": [
+    {
+      "ticker": "INTC",
+      "name": "Intel Corp",
+      "investment_type": "equity_13f",
+      "first_disclosed": "2026-Q1",
+      "investment_amount_usd": 5000000000,
+      "thesis": "$5B战略投资, 联合开发数据中心+PC芯片, x86+Arm生态",
+      "sector": "Semiconductors"
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave Inc",
+      "investment_type": "equity_13f",
+      "first_disclosed": "2024-Q4",
+      "investment_amount_usd": 2000000000,
+      "thesis": "GPU 云服务最大投资标的, $87.20/股加仓 2B, 是 NVIDIA 的最大客户兼联合体",
+      "sector": "AI Infrastructure"
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "investment_type": "equity_13f",
+      "first_disclosed": "2025-Q4",
+      "investment_amount_usd": null,
+      "thesis": "EDA 芯片设计软件巨头, NVIDIA 自身设计离不开",
+      "sector": "Software"
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp",
+      "investment_type": "equity_13f",
+      "first_disclosed": "2025-Q4",
+      "investment_amount_usd": null,
+      "thesis": "光通信元件, NVIDIA AI 数据中心高速互联关键供应商",
+      "sector": "Optical Networking"
+    },
+    {
+      "ticker": "NOK",
+      "name": "Nokia",
+      "investment_type": "equity_13f",
+      "first_disclosed": "2026-Q1",
+      "investment_amount_usd": null,
+      "thesis": "AI-RAN 联合开发, 5G/6G 网络接入 NVIDIA AI 基础设施",
+      "sector": "Telecom Equipment"
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "investment_type": "strategic_announced",
+      "first_disclosed": "2026-03",
+      "investment_amount_usd": 2000000000,
+      "thesis": "欧洲 AI 云独角兽, $2B 投资附带 5GW GPU 部署承诺",
+      "sector": "AI Infrastructure"
+    },
+    {
+      "ticker": "GLW",
+      "name": "Corning Inc",
+      "investment_type": "strategic_announced",
+      "first_disclosed": "2026-04",
+      "investment_amount_usd": 3200000000,
+      "thesis": "光纤+玻璃基板, AI 数据中心铺设需求暴增, $3.2B 战略投资",
+      "sector": "Materials"
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN Ltd",
+      "investment_type": "strategic_announced",
+      "first_disclosed": "2026-04",
+      "investment_amount_usd": 2100000000,
+      "thesis": "AI 算力中心运营商 (前矿企转型), $2.1B 投资支持 GPU 扩容",
+      "sector": "AI Infrastructure"
+    },
+    {
+      "ticker": "RXRX",
+      "name": "Recursion Pharmaceuticals",
+      "investment_type": "equity_13f",
+      "first_disclosed": "2023-Q3",
+      "investment_amount_usd": 76000000,
+      "thesis": "AI 药物发现, NVIDIA $76M 战略投资 + 联合 DGX 部署",
+      "sector": "Biotech AI"
+    },
+    {
+      "ticker": "SOUN",
+      "name": "SoundHound AI",
+      "investment_type": "exited",
+      "first_disclosed": "2023-Q4",
+      "investment_amount_usd": 3670000,
+      "thesis": "语音 AI, NVIDIA 早期投资 $3.67M, 已 2024 减仓",
+      "sector": "Conversational AI"
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "investment_type": "exited",
+      "first_disclosed": "2023-Q4",
+      "investment_amount_usd": 147300000,
+      "thesis": "NVIDIA 收购未遂的 CPU IP 巨头, 持有 $147M 后 Q4 大幅减仓",
+      "sector": "Semiconductors"
+    },
+    {
+      "ticker": "APLD",
+      "name": "Applied Digital",
+      "investment_type": "exited",
+      "first_disclosed": "2024-Q2",
+      "investment_amount_usd": null,
+      "thesis": "AI 数据中心, NVIDIA 参与 $160M 私募, 2026 Q4 清仓",
+      "sector": "AI Infrastructure"
+    },
+    {
+      "ticker": "SDGR",
+      "name": "Schrodinger Inc",
+      "investment_type": "strategic_partner",
+      "first_disclosed": null,
+      "investment_amount_usd": null,
+      "thesis": "AI 分子模拟药物发现, Jensen Huang 直接点名要 \"think bigger\", 深度战略伙伴",
+      "sector": "Biotech AI"
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs",
+      "investment_type": "strategic_partner",
+      "first_disclosed": null,
+      "investment_amount_usd": null,
+      "thesis": "PCIe/CXL 连接芯片, NVIDIA AI 服务器关键互联组件供应商",
+      "sector": "Connectivity Chips"
+    },
+    {
+      "ticker": "SERV",
+      "name": "Serve Robotics",
+      "investment_type": "exited",
+      "first_disclosed": "2024-Q1",
+      "investment_amount_usd": null,
+      "thesis": "送餐机器人, NVIDIA 早期股东已退出",
+      "sector": "Robotics"
+    },
+    {
+      "ticker": "NNOX",
+      "name": "Nano-X Imaging",
+      "investment_type": "exited",
+      "first_disclosed": "2024-Q1",
+      "investment_amount_usd": null,
+      "thesis": "AI 医疗影像, NVIDIA 早期股东已退出",
+      "sector": "Medical AI"
+    },
+    {
+      "ticker": "DLR",
+      "name": "Digital Realty Trust",
+      "investment_type": "strategic_partner",
+      "first_disclosed": null,
+      "investment_amount_usd": null,
+      "thesis": "AI 数据中心 REIT, NVIDIA DGX Cloud 部署合作方",
+      "sector": "Data Center REIT"
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv Holdings",
+      "investment_type": "strategic_partner",
+      "first_disclosed": null,
+      "investment_amount_usd": null,
+      "thesis": "AI 数据中心电源+冷却, NVIDIA 供应链核心环节",
+      "sector": "Data Center Infrastructure"
+    },
+    {
+      "ticker": "PSTG",
+      "name": "Pure Storage",
+      "investment_type": "strategic_partner",
+      "first_disclosed": null,
+      "investment_amount_usd": null,
+      "thesis": "AI 存储, 与 NVIDIA AIRI 集成",
+      "sector": "Enterprise Storage"
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks",
+      "investment_type": "strategic_partner",
+      "first_disclosed": null,
+      "investment_amount_usd": null,
+      "thesis": "AI 网络交换机, 与 NVIDIA Spectrum-X 竞合关系",
+      "sector": "Networking"
+    },
+    {
+      "ticker": "GBTG",
+      "name": "Global Foundries",
+      "investment_type": "strategic_partner",
+      "first_disclosed": null,
+      "investment_amount_usd": null,
+      "thesis": "代工厂, 受 NVIDIA AI 芯片需求外溢受益",
+      "sector": "Foundry"
+    }
+  ]
+}

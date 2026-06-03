@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "installCommand": null,
+  "cleanUrls": false,
+  "ignoreCommand": "test -f index.html",
+  "headers": [
+    {
+      "source": "/data.json",
+      "headers": [
+        {"key": "Cache-Control", "value": "public, max-age=300, s-maxage=300"}
+      ]
+    },
+    {
+      "source": "/c/(.*)",
+      "headers": [
+        {"key": "Cache-Control", "value": "public, max-age=300, s-maxage=300"}
+      ]
+    }
+  ]
+}
